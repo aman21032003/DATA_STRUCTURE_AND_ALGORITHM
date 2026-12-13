@@ -1,0 +1,1 @@
+A Python-based repository covering Data Structures and Algorithms (DSA) concepts, implementations, and problem-solving solutions. Includes essential topics such as Arrays, Strings, Linked Lists, Stacks, Queues, Trees, Graphs, Sorting, Searching, Recursion, and Dynamic Programming to strengthen programming fundamentals and improve problem-solving skills.
